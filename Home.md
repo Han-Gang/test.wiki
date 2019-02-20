@@ -14,6 +14,6 @@ def exec_cmd(cmd, wait=True, timeout=60, shell=True):
                     child.terminate()
                     return (128, 'timeout to exec cmd', 'timeout to exec cmd')
                 else:
-                    time.sleep(1)
+                    time.sleep(0.001)
 
     return (0, "", "")
