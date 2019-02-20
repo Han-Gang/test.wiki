@@ -1,4 +1,4 @@
-`def exec_cmd(cmd, wait=True, timeout=60, shell=True):
+def exec_cmd(cmd, wait=True, timeout=60, shell=True):
     child = subprocess.Popen(cmd, shell=shell, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
     if wait:
@@ -17,4 +17,3 @@
                     time.sleep(1)
 
     return (0, "", "")
-`
